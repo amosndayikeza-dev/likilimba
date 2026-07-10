@@ -1,0 +1,19 @@
+# Fichiers de cache
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Fichiers de configuration personnelle (à créer par l'utilisateur)
+src/Config/config.local.php
+config.local.php
+
+# Fichiers temporaires
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Ne pas exclure vendor/ et public/assets/
+# vendor/      ← commenté pour être inclus
+# public/assets/ ← commenté pour être inclus
